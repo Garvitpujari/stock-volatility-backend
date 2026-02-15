@@ -1,0 +1,6 @@
+*
+!data/
+!data/main.py
+!data/epoch.pth
+!requirements.txt
+!.gitignore
